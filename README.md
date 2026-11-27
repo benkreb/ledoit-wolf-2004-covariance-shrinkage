@@ -55,7 +55,7 @@ Twenty assets, mean correlation 0.25, 60 observations, unless stated.
 
 - **The condition number.** At `N/T = 0.1` the sample matrix has a condition number of 45; at 0.95 it is 17,450, and from 1 on it has no inverse. The shrunk matrix stays between 37 and 63 over the whole range, past `N/T = 2`.
 - **The weights.** In the minimum-variance portfolio the largest absolute weight rises from 0.34 to 0.88 with `S`; with shrinkage it stays between 0.32 and 0.44. In mean-variance portfolios with means from the sample, the standard deviation of each asset's weight over 50 samples averages 0.54 with `S` and 0.28 with shrinkage; at `N = 30, T = 35`, 9.87 against 0.38. With the true means it falls to 0.11: most of what is left comes from the means.
-- **`delta*` against the best intensity.** Over 36 settings (`N` 10–30, `T` 30–240, mean correlation 0.1–0.4) the average loss with `delta*` exceeds the loss with the best fixed intensity by at most 8.8 per cent (150 samples per setting). `delta*` sits on average 0.01 to 0.13 above that intensity.
+- **`delta*` against the best intensity.** Over 36 settings (`N` 10–30, `T` 30–240, mean correlation 0.1–0.4) the average loss with `delta*` exceeds the loss with the best fixed intensity by at most 8.8 per cent (150 samples per setting). On average `delta*` lies between 0.01 below and 0.13 above that intensity, mostly above.
 - **Shrinkage does not always help.** At a mean correlation of 0.4 the sector structure is strong and the single-correlation target is wrong; in 7 of the 12 settings at that correlation the shrunk matrix has a larger loss than `S`, by up to 3.4 per cent. At lower correlations shrinkage reduces the loss by 1 to 74 per cent.
 
 ## What is deliberately left out
